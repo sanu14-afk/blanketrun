@@ -1,0 +1,6 @@
+{
+  "name": "ReliefRoute — The Need-First Resource Intelligence Network",
+  "description": "Intelligent cold-score resource allocation connecting donors, volunteers, and shelters so essential winter supplies reach where they prevent the greatest immediate hardship.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
