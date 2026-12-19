@@ -1,20 +1,56 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# ReliefRoute
 
-# Run and deploy your AI Studio app
+ReliefRoute is a smart donation management and resource allocation platform that connects donors, collection points, volunteers, and shelters to ensure efficient distribution of essential resources such as blankets and jackets.
 
-This contains everything you need to run your app locally.
+It helps coordinate donations, track inventory, manage shelter requirements, and organize volunteer pickups to make relief distribution faster, more transparent, and more efficient.
 
-View your app in AI Studio: https://ai.studio/apps/ba1ce139-d5df-42ef-83d0-89ec7f047d5b
+## Features
+
+- Donor registration and donation management
+- Shelter registration and resource requirement tracking
+- Volunteer coordination and pickup management
+- Real-time inventory tracking
+- Smart resource allocation
+- Admin dashboard and analytics
+- Weather-based relief support
+
+## Tech Stack
+
+- Frontend: React, TypeScript, Vite
+- Backend: Node.js
+- Database: AWS DynamoDB
+- Cloud Infrastructure: AWS SAM
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
+**Prerequisites:** Node.js and npm.
 
+1. Clone the repository:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   git clone https://github.com/sanu14-afk/blanketrun.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd blanketrun
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Configure your environment variables using `.env.example`.
+
+5. Start the application:
+
+   ```bash
+   npm run dev
+   ```
+
+## Project Goal
+
+ReliefRoute aims to bridge the gap between donors and people in need by creating an organized, technology-driven relief distribution system.
